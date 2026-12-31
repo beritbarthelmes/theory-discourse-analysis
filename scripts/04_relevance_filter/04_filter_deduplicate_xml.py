@@ -1,22 +1,13 @@
 """
 Project: Theory Discourse Analysis
 
-Identify and remove duplicate article XML files based on embedded MD5 identifiers
-in TEI-encoded full-text documents.
+Identify duplicate TEI XML files using embedded MD5 identifiers.
+Duplicate files are removed before subsequent processing.
 
-Purpose:
-- Detect duplicate articles produced during bulk XML ingestion (e.g., via GROBID or EBSCO exports)
-- Ensure one-to-one correspondence between XML files and articles in the analytic corpus
+Input: Directory containing TEI XML files.
+Output: Deduplicated XML directory.
 
-Inputs:
-- Directory containing TEI XML files with <idno type="MD5"> identifiers
-
-Outputs:
-- Duplicate XML files are deleted in-place from the input directory
-
-Notes:
-- Deduplication relies on the presence and correctness of MD5 identifiers in TEI headers
-- Intended as a preprocessing step prior to text extraction and stance classification
+This script was used during corpus construction.
 """
 
 
