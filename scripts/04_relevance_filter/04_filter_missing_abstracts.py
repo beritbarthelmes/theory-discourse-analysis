@@ -1,21 +1,11 @@
 """
 Project: Theory Discourse Analysis
 
-Remove article XML files that lack an abstract as part of corpus quality control.
+Remove TEI XML files without abstracts before relevance
+screening and stance classification.
 
-Purpose:
-- Enforce a minimum metadata/content standard for inclusion in the analytic corpus
-- Exclude articles without abstracts, which cannot be reliably screened or classified
-
-Inputs:
-- Directory containing TEI XML files
-
-Outputs:
-- XML files without <abstract> elements are deleted in-place from the input directory
-
-Notes:
-- Assumes TEI-compliant XML structure with namespace http://www.tei-c.org/ns/1.0
-- Intended as an early preprocessing step prior to relevance screening and text extraction
+Input: Directory containing TEI XML files.
+Output: XML files retained for subsequent processing.
 """
 
 
