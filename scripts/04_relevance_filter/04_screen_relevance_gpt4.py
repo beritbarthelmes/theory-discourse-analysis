@@ -1,19 +1,12 @@
 """
 Project: Theory Discourse Analysis
 
-Screen article abstracts for conceptual relevance to a target theory using LLM-assisted annotations.
+Original LLM-assisted relevance screening of article abstracts.
 
-Outputs:
-- CSV file with per-article relevance ratings, rationales, and mean relevance score
-  (written to: <output>/<output_filename>.csv)
-- Log file capturing run metadata and backoff events
-  (written to: <output>/<output_filename>.log)
+Default settings: GPT-4, temperature = 0, 10 iterations.
+Outputs: Article-level relevance ratings and rationales.
 
-Notes:
-- Uses the OpenAI ChatCompletions API to label abstracts as "relevant" vs "irrelevant"
-- Designed as an annotation aid: automated labels should be reviewed by an expert
-- For reproducibility, record the model name, temperature, and evaluation window
-- Requires an API key in the environment (e.g., GPT4_KEY) and local TEI XML inputs
+This script is separate from the final stance classification.
 """
 
 
