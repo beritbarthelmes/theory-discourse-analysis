@@ -18,8 +18,7 @@ suppressPackageStartupMessages({
 
 # 1. Settings
 
-# Use the final 291-article consensus CSV.
-INPUT_FILE <- "CONSENSUSrater1rater2_GPT.csv"
+INPUT_FILE <- "memory_decay_corpus_291.csv"
 OUT <- "Scientometrics_results_291"
 
 # Set TRUE to export individual CSVs as well.
@@ -73,7 +72,7 @@ if (!file.exists(INPUT_FILE)) {
   if (interactive()) {
     INPUT_FILE <- file.choose()
   } else {
-    stop("Input CSV file not found. Put CONSENSUSrater1rater2_GPT.csv in the working directory, or supply its full path.")
+    stop("Input CSV file not found. Put memory_decay_corpus_291.csv in the working directory, or supply its full path.")
   }
 }
 
@@ -118,7 +117,7 @@ if (length(missing_columns) > 0) {
 # Check sample size.
 if (nrow(raw) != EXPECTED_N) {
   stop("Expected ", EXPECTED_N, " articles, but found ", nrow(raw),
-       ". Check INPUT_FILE: the older CSV has the same filename but more rows.")
+       ". Check INPUT_FILE: use the final 291-article dataset.")
 }
 
 # Check renumbered article IDs.
