@@ -24,8 +24,7 @@ from dotenv import load_dotenv
 
 # create argument parser
 parser = argparse.ArgumentParser()
-parser.add_argument("--model", type=str, default="gpt-4", help="OpenAI model name")
-parser.add_argument("--output_filename", type=str, required=True, help="Base name for output CSV/log")
+parser.add_argument("--model", type=str, default="gpt-6.1-terra", help="OpenAI model name")parser.add_argument("--output_filename", type=str, required=True, help="Base name for output CSV/log")
 parser.add_argument("-i", "--input", type=str, required=True, help="directory with input files")
 parser.add_argument("-o", "--output", type=str, required=True, help="directory of output file")
 parser.add_argument("-iter", "--iterations", type=int, required=False, default=10, help="number of iterations per article")
