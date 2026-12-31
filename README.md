@@ -61,8 +61,8 @@ Stance categories characterize discursive positioning rather than evidential str
 
 The repository provides code and article-level classification data to support transparency and reproducibility.
 
-- Final analytical dataset: `CONSENSUSrater1rater2_GPT.csv`
-- All substantive and temporal analyses are based on human consensus classifications.
+- Final analytical dataset: `memory_decay_corpus_291.csv`
+- - All substantive and temporal analyses are based on human consensus classifications.
 - LLM-generated classifications are used for methodological comparison.
 - Automated classification requires user-provided API credentials.
 - Full-text articles and parsed XML files are not publicly distributed.
